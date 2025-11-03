@@ -1,0 +1,52 @@
+@import "variables";
+@import "config";
+
+body {
+  background-color: $blue-950;
+  height: 100vh;
+  padding: 1rem;
+  font-family: $font-family-base;
+  align-content: center;
+  text-align: center;
+}
+
+.container {
+  background: $blue-900;
+  padding: 2rem 1rem;
+  border-radius: 1rem;
+}
+
+.header-h3 {
+  color: $green-300;
+  font-size: 0.75rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+}
+
+.main {
+  p {
+    font-size: $font-size-quote;
+    font-weight: 600;
+    color: $blue-200;
+    height: 30vh;
+    overflow: scroll;
+  }
+}
+
+.footer-pattern {
+  margin: 1rem 0;
+}
+
+.footer-span {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background-color: white;
+  background: $green-300;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  cursor: pointer;
+}
