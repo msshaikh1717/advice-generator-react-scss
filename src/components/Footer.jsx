@@ -5,8 +5,10 @@ const url = "https://api.adviceslip.com/advice";
 
 function Footer({ setId, setAdvice }) {
   function handleGenerateAdvice() {
-    async function getAdvice(url) {
-      const res = await fetch(url);
+    async function getAdvice() {
+      const res = await fetch(
+        `https://api.adviceslip.com/advice?timestamp=${Date.now()}`
+      );
       const data = await res.json();
       setId(data.slip.id);
       setAdvice(data.slip.advice);
